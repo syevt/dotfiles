@@ -17,6 +17,9 @@ show_label = true
 display = "full"
 hide_when_single_layout = false
 
+[widget.keyboard_layout.actions]
+left = "exec ~/.dotfiles/.config/umbriel/scripts/set_keyboard_layout.sh toggle"
+
 [osd.kinds]
 keyboard_layout = false
 

@@ -1,0 +1,117 @@
+[include]
+files = [
+#   "/run/current-system/sw/share/umbriel/effects/border/pulse/effect.toml",
+#   "/run/current-system/sw/share/umbriel/effects/animation/reveal/effect.toml",
+#   "/run/current-system/sw/share/umbriel/effects/animation/squash/effect.toml",
+#   "~/data/projects/community-umbriel-shaders/window/fire-tendrils/effect.toml",
+#   "~/data/projects/community-umbriel-shaders/animation/flame-grilled/effect.toml",
+#   "~/data/projects/community-umbriel-shaders/animation/ghostly-tear-wave/effect.toml",
+#   "~/data/projects/community-umbriel-shaders/animation/hologram-boot/effect.toml",
+  "~/data/projects/community-umbriel-shaders/animation/shattered-glass/effect.toml",
+#   "~/data/projects/community-umbriel-shaders/border/beach-surf/effect.toml",
+#   "~/data/projects/community-umbriel-shaders/border/dual-orbit/effect.toml",
+#   "~/data/projects/community-umbriel-shaders/border/faerie-magic/effect.toml",
+#   "~/data/projects/community-umbriel-shaders/border/flowing-water/effect.toml",
+#   "~/data/projects/community-umbriel-shaders/border/fuse/effect.toml",
+#   "~/data/projects/community-umbriel-shaders/border/ghostly-tear-border/effect.toml",
+#   "~/data/projects/community-umbriel-shaders/border/heartbeat/effect.toml",
+#   "~/data/projects/community-umbriel-shaders/border/lightning/effect.toml",
+#   "~/data/projects/community-umbriel-shaders/border/neon-bleed/effect.toml",
+#   "~/data/projects/community-umbriel-shaders/border/portal-lava/effect.toml",
+#   "~/data/projects/community-umbriel-shaders/border/rainbow/effect.toml",
+#   "~/data/projects/community-umbriel-shaders/border/sentient-runner/effect.toml",
+#   "~/data/projects/community-umbriel-shaders/border/sentient-spark/effect.toml",
+#   "~/data/projects/community-umbriel-shaders/border/spectrum/effect.toml",
+#   "~/data/projects/community-umbriel-shaders/cursor/frayed-veil/effect.toml",
+#   "~/data/projects/community-umbriel-shaders/cursor/pond-wake/effect.toml",
+#   "~/data/projects/community-umbriel-shaders/cursor/spectral-wake/effect.toml",
+]
+
+# [animation.windows_in]
+# effect = "reveal"
+#
+# [animation.windows_out]
+# effect = "reveal"
+
+# [animation.windows_in]
+# enabled = true
+# effect = "flame-grilled"
+# duration_ms = 1200
+# curve = "linear"
+#
+# [animation.windows_out]
+# enabled = true
+# effect = "flame-grilled"
+# duration_ms = 1100
+# curve = "linear"
+
+# [animation.windows_in]
+# enabled = true
+# effect = "ghostly-tear-wave"
+# duration_ms = 400
+# curve = "linear"
+#
+# [animation.windows_out]
+# enabled = true
+# effect = "ghostly-tear-wave"
+# duration_ms = 400
+# curve = "linear"
+
+# [animation.windows_in]
+# enabled = true
+# effect = "hologram-boot"
+# duration_ms = 400
+# curve = "linear"
+#
+# [animation.windows_out]
+# enabled = true
+# effect = "hologram-boot"
+# duration_ms = 400
+# curve = "linear"
+
+[animation.windows_in]
+enabled = true
+effect = "shattered-glass"
+duration_ms = 400
+curve = "linear"
+
+[animation.windows_out]
+enabled = true
+effect = "shattered-glass"
+duration_ms = 400
+curve = "linear"
+
+[animation.windows_move]
+# effect = "squash"
+# enabled = true
+# curve = "spring:1,800"
+
+[effects]
+# max_fps = 30
+# border = "beach-surf"
+# border = "dual-orbit"
+# border = "faerie-magic"
+# border = "flowing-water"
+# border = "fuse"
+# border = "ghostly-tear-border"
+# border = "heartbeat"
+# border = "lightning"
+# border = "neon-bleed"
+# border = "portal-lava"
+# border = "rainbow"
+# border = "sentient-runner"
+# border = "sentient-spark"
+# border = "spectrum"
+# window = "window.fire-tendrils"
+# cursor = "frayed-veil"
+# cursor = "cursor.pond-wake"
+# cursor = "spectral-wake"
+
+[animation.windows_drag]
+physics = true
+stiffness = 500.0
+damping = 20
+coupling = 100.0
+pointer_response = 2.0
+max_displacement_px = 100.0
+settle_after_pause_s = 0.15

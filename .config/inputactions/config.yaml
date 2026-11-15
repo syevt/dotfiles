@@ -24,55 +24,68 @@ anchors:
 
   - &kpat_shape 'GE4A61AhGN9YEh2dABA7FxIgQxNJRlkOZFNjxGNTZAA='
 
+overlay:
+  mouse_stroke:
+    enable: true
+
 mouse:
   gestures:
     - type: stroke
       strokes: [ *left ]
       mouse_buttons: [ right ]
       actions:
-        - command: niri msg action focus-column-left
+        # - command: niri msg action focus-column-left
+        - command: umbriel msg window-focus-left
+
 
     - type: stroke
       strokes: [ *right ]
       mouse_buttons: [ right ]
       actions:
-        - command: niri msg action focus-column-right
+        # - command: niri msg action focus-column-right
+        - command: umbriel msg window-focus-right
 
     - type: stroke
       strokes: [ *up ]
       mouse_buttons: [ right ]
       actions:
-        - command: niri msg action focus-window-or-workspace-down
+        # - command: niri msg action focus-window-or-workspace-down
+        - command: umbriel msg workspace-next
 
     - type: stroke
       strokes: [ *down ]
       mouse_buttons: [ right ]
       actions:
-        - command: niri msg action focus-window-or-workspace-up
+        # - command: niri msg action focus-window-or-workspace-up
+        - command: umbriel msg workspace-previous
 
     - type: stroke
       strokes: [ *left_then_up ]
       mouse_buttons: [ right ]
       actions:
-        - command: niri msg action open-overview
+        # - command: niri msg action open-overview
+        - command: umbriel msg overview-toggle
 
     - type: stroke
       strokes: [ *down_then_right ]
       mouse_buttons: [ right ]
       actions:
-        - command: niri msg action close-window
+        # - command: niri msg action close-window
+        - command: umbriel msg window-close
 
     - type: stroke
       strokes: [ *top_right_to_bottom_left ]
       mouse_buttons: [ right ]
       actions:
-        - command: niri msg action switch-preset-column-width
+        # - command: niri msg action switch-preset-column-width
+        - command: umbriel msg window-cycle-primary-extent
 
     - type: stroke
       strokes: [ *bottom_left_to_top_right ]
       mouse_buttons: [ right ]
       actions:
-        - command: niri msg action maximize-column
+        # - command: niri msg action maximize-column
+        - command: umbriel msg window-toggle-maximize
 
     - type: stroke
       strokes: [ *tilde ]

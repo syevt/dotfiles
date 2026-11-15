@@ -8,17 +8,20 @@
 # and in the NixOS manual (accessible by running ‘nixos-help’).
 {
   # config,
+  umbriel,
   pkgs,
   ...
 }: let
   userName = "syevt"; # my user names are the same, both for the system and on github, change appropriately
   dotfilesDir = "/home/${userName}/.dotfiles";
-  home-manager = builtins.fetchTarball https://github.com/nix-community/home-manager/archive/release-26.05.tar.gz;
+  # this temporarily moved to /etc/nixos/flake.nix to get Umbriel to install
+  # home-manager = builtins.fetchTarball https://github.com/nix-community/home-manager/archive/release-26.05.tar.gz;
 in {
   imports = [
     # Include the results of the hardware scan.
     ./hardware-configuration.nix
-    (import "${home-manager}/nixos")
+    umbriel.nixosModules.default
+    # (import "${home-manager}/nixos")
   ];
 
   home-manager.backupFileExtension = "backup";
@@ -49,6 +52,7 @@ in {
           ".config/niri"
           ".config/noctalia"
           ".config/nvim"
+          ".config/umbriel"
           ".gitconfig"
           ".tmux/gruvbox-dark.sh"
           ".tmux/segments/"
@@ -262,6 +266,7 @@ in {
     # that's the hack to make things like `nodenv` work
     nix-ld.enable = true;
     niri.enable = true;
+    umbriel.enable = true;
   };
 
   nixpkgs.config.allowUnfree = true;
@@ -358,7 +363,6 @@ in {
     usbutils
     viber
     vlc
-    vscode
     wl-clipboard
     xclip
     xsensors

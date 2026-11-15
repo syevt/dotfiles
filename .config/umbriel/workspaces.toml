@@ -1,0 +1,19 @@
+[[workspace]]
+name = "1"
+layout.mode = "scrolling"
+
+[[workspace]]
+name = "2"
+layout.mode = "scrolling"
+
+[[workspace]]
+name = "3"
+layout.mode = "scrolling"
+
+[[workspace]]
+name = "4"
+layout.mode = "scrolling"
+
+[[workspace]]
+name = "5"
+layout.mode = "stacking"
