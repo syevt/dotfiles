@@ -1,6 +1,7 @@
 # Optional title bar with modifier-free dragging and floating frame resizing.
 [appearance.title_bar]
-mode = "forced" # Follow client decoration preferences.
+# mode = "forced" # Follow client decoration preferences.
+mode = "off"
 # Use "negotiated" to hide bars on Wayland windows that do not negotiate decorations.
 # Use "forced" to always show bars, or "off" to hide them. Window rules can override this.
 height = 16

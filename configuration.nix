@@ -218,8 +218,25 @@ in {
       };
     };
 
+    displayManager.noctalia-greeter = {
+      enable = true;
+
+      settings = {
+        cursor = {
+          theme = "Bibata-Modern-Ice";
+          size = 24;
+          path = "${pkgs.bibata-cursors}/share/icons";
+        };
+
+        keyboard = {
+          layout = "us";
+          variant = "dvorak";
+        };
+      };
+    };
+
     # Enable the KDE Plasma Desktop Environment.
-    displayManager.sddm.enable = true;
+    # displayManager.sddm.enable = true;
     desktopManager.plasma6.enable = true;
 
     # Enable CUPS to print documents.
