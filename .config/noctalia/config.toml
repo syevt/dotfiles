@@ -29,3 +29,23 @@ address = "Kharkiv, UA"
 
 [shell.mpris]
 blacklist = [ "firefox", "chromium", "chrome" ]
+
+[plugin_settings."thepunkoff/pomodoro"]
+enable-work-timer-sound = true
+use-bundled-alarm-sound = true
+bypass-noctalia-sound-globals = true
+work-duration = 45
+short-break-duration = 10
+long-break-duration = 30
+
+[widget.widget]
+type = "thepunkoff/pomodoro:widget"
+widget-glyph-main = "time-duration-45"
+# widget-glyph-main = "pomodoro"
+widget-glyph-work = "clock-play"
+widget-glyph-break = "coffee"
+
+[widget.cat]
+input_devices = [ "/dev/input/by-path/platform-i8042-serio-0-event-kbd" ]
+type = "noctalia/bongocat:cat"
+# scale = 1.4

@@ -8,13 +8,18 @@
 # moves anything behind them.
 
 [[window_rule]]
+default_maximize = true
 # match.is_maximized_to_edges = true
 # blur = true
-match.is_alone = true
+# match.is_alone = true
 # default_maximize = true
 # match.is_only_window = true
+# border_width = 2
+# border_effect = "off"
+
+[[window_rule]]
+match.is_maximized = true
 border_width = 0
-border_effect = "off"
 
 [[window_rule]]
 match.app_id = "^dev.noctalia.Noctalia$"

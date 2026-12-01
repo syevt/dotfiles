@@ -20,7 +20,7 @@ in {
   imports = [
     # Include the results of the hardware scan.
     ./hardware-configuration.nix
-    umbriel.nixosModules.default
+    # umbriel.nixosModules.default
     # (import "${home-manager}/nixos")
   ];
 
@@ -258,12 +258,13 @@ in {
 
     tuned.enable = true;
     upower.enable = true;
+    gvfs.enable = true;
   };
 
   users.users.${userName} = {
     isNormalUser = true;
     description = "syevt";
-    extraGroups = ["networkmanager" "wheel"];
+    extraGroups = ["networkmanager" "wheel" "input"];
     packages = with pkgs; [
       kdePackages.kate
     ];
@@ -284,6 +285,7 @@ in {
     nix-ld.enable = true;
     niri.enable = true;
     umbriel.enable = true;
+    luciole.enable = true;
   };
 
   nixpkgs.config.allowUnfree = true;
@@ -330,6 +332,7 @@ in {
     delta
     dig
     elastic
+    evtest
     kdePackages.falkon
     fd
     fuzzel
@@ -353,7 +356,6 @@ in {
     mpvpaper
     neovim
     niri
-    noctalia
     noto-fonts-color-emoji
     oh-my-zsh
     pcmanfm
@@ -380,6 +382,7 @@ in {
     usbutils
     viber
     vlc
+    waybar
     wl-clipboard
     xclip
     xsensors

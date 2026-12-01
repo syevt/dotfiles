@@ -171,6 +171,10 @@ options = "caps:swapescape"
 # repeat_delay = 600
 track_layout = "global"
 
+[input.touchpad]
+tap = true
+natural_scroll = true
+
 # ==============================================================================
 # Layer rules
 # https://docs.noctalia.dev/umbriel/layer-rules/
@@ -193,10 +197,10 @@ blur_optimized = false
 # the overview after a short delay.
 # Overview: https://docs.noctalia.dev/umbriel/workspaces-overview/
 # Animation: https://docs.noctalia.dev/umbriel/animation/
-[hot_corners.top_left]
-enabled = true
-delay_ms = 500
-action = "overview-open"
+# [hot_corners.top_left]
+# enabled = true
+# delay_ms = 500
+# action = "overview-open"
 
 # Window-rule opacity and blur fade on focus changes by default. Disable this
 # independently of border fades, or choose its own duration and curve.
