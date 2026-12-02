@@ -18,8 +18,12 @@ default_maximize = true
 # border_effect = "off"
 
 [[window_rule]]
-match.is_maximized = true
+match.is_alone = true
 border_width = 0
+
+# [[window_rule]]
+# match.is_maximized = true
+# border_width = 0
 
 [[window_rule]]
 match.app_id = "^dev.noctalia.Noctalia$"

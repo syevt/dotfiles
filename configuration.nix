@@ -8,20 +8,19 @@
 # and in the NixOS manual (accessible by running ‘nixos-help’).
 {
   # config,
-  umbriel,
+  lib,
   pkgs,
   ...
 }: let
   userName = "syevt"; # my user names are the same, both for the system and on github, change appropriately
   dotfilesDir = "/home/${userName}/.dotfiles";
   # this temporarily moved to /etc/nixos/flake.nix to get Umbriel to install
-  # home-manager = builtins.fetchTarball https://github.com/nix-community/home-manager/archive/release-26.05.tar.gz;
+  home-manager = builtins.fetchTarball https://github.com/nix-community/home-manager/archive/release-26.11.tar.gz;
 in {
   imports = [
     # Include the results of the hardware scan.
     ./hardware-configuration.nix
-    # umbriel.nixosModules.default
-    # (import "${home-manager}/nixos")
+    (import "${home-manager}/nixos")
   ];
 
   home-manager.backupFileExtension = "backup";
@@ -145,6 +144,7 @@ in {
     systemd.user.services.inputactions-client = {
       Unit = {
         Description = "InputActions client";
+        PartOf = ["graphical-session.target"];
         After = ["graphical-session.target"];
       };
 
@@ -155,9 +155,26 @@ in {
       };
 
       Install = {
-        WantedBy = ["default.target"];
+        WantedBy = ["graphical-session.target"];
       };
     };
+
+    # systemd.user.services.inputactions-client = {
+    #   Unit = {
+    #     Description = "InputActions client";
+    #     After = ["graphical-session.target"];
+    #   };
+    #
+    #   Service = {
+    #     ExecStart = "${config.home.homeDirectory}/.local/bin/inputactions-client";
+    #     Restart = "always";
+    #     RestartSec = 3;
+    #   };
+    #
+    #   Install = {
+    #     WantedBy = ["default.target"];
+    #   };
+    # };
   };
 
   # Bootloader.
@@ -221,12 +238,13 @@ in {
     displayManager.noctalia-greeter = {
       enable = true;
 
+      cursorTheme = {
+        package = pkgs.bibata-cursors;
+        name = "Bibata-Modern-Ice";
+      };
+
       settings = {
-        cursor = {
-          theme = "Bibata-Modern-Ice";
-          size = 24;
-          path = "${pkgs.bibata-cursors}/share/icons";
-        };
+        cursor.size = 24;
 
         keyboard = {
           layout = "us";
@@ -238,6 +256,8 @@ in {
     # Enable the KDE Plasma Desktop Environment.
     # displayManager.sddm.enable = true;
     desktopManager.plasma6.enable = true;
+
+    displayManager.defaultSession = lib.mkForce "umbriel";
 
     # Enable CUPS to print documents.
     printing.enable = true;
@@ -285,7 +305,8 @@ in {
     nix-ld.enable = true;
     niri.enable = true;
     umbriel.enable = true;
-    luciole.enable = true;
+    # noctalia.enable = true;
+    # luciole.enable = true;
   };
 
   nixpkgs.config.allowUnfree = true;
@@ -356,6 +377,7 @@ in {
     mpvpaper
     neovim
     niri
+    noctalia
     noto-fonts-color-emoji
     oh-my-zsh
     pcmanfm

@@ -20,11 +20,10 @@ files = [
   "titlebars.toml",
   "workspaces.toml",
   "window_rules.toml",
-  "noctalia.toml",
-]
+  ]
 
 [include.optional]
-files = []
+files = ["noctalia.toml"]
 
 # ==============================================================================
 # General
