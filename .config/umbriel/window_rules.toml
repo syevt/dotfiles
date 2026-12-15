@@ -10,16 +10,16 @@
 [[window_rule]]
 default_maximize = true
 # match.is_maximized_to_edges = true
-# blur = true
+blur = true
 # match.is_alone = true
 # default_maximize = true
 # match.is_only_window = true
-# border_width = 2
+border_width = 0
 # border_effect = "off"
 
-[[window_rule]]
-match.is_alone = true
-border_width = 0
+# [[window_rule]]
+# match.is_alone = true
+# border_width = 0
 
 # [[window_rule]]
 # match.is_maximized = true
@@ -52,16 +52,23 @@ match.app_id = "^firefox$"
 default_workspace = "2"
 
 [[window_rule]]
-match.app_id = "Audacious"
+match.title = "Audacious"
 default_workspace = "5"
+default_position = { x = 25, y = 105, anchor = "top_left" }
+default_floating_size_px = { width = 617, height = 878 }
 default_floating = true
+blur = false
+opacity = 0.93
 # title_bar = "off"
 border_width = 0
 
 [[window_rule]]
 match.app_id = "gis-weather.py"
+blur = false
 default_workspace = "5"
 default_position = { x = 0, y = 0, anchor = "top_right" }
+# default_floating_size = { width = 0.1, height = 0.1 }
+shadow = false
 default_floating = true
 title_bar = "off"
 border_width = 0

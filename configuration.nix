@@ -14,7 +14,6 @@
 }: let
   userName = "syevt"; # my user names are the same, both for the system and on github, change appropriately
   dotfilesDir = "/home/${userName}/.dotfiles";
-  # this temporarily moved to /etc/nixos/flake.nix to get Umbriel to install
   home-manager = builtins.fetchTarball https://github.com/nix-community/home-manager/archive/release-26.11.tar.gz;
 in {
   imports = [
@@ -158,23 +157,6 @@ in {
         WantedBy = ["graphical-session.target"];
       };
     };
-
-    # systemd.user.services.inputactions-client = {
-    #   Unit = {
-    #     Description = "InputActions client";
-    #     After = ["graphical-session.target"];
-    #   };
-    #
-    #   Service = {
-    #     ExecStart = "${config.home.homeDirectory}/.local/bin/inputactions-client";
-    #     Restart = "always";
-    #     RestartSec = 3;
-    #   };
-    #
-    #   Install = {
-    #     WantedBy = ["default.target"];
-    #   };
-    # };
   };
 
   # Bootloader.
@@ -258,6 +240,12 @@ in {
     desktopManager.plasma6.enable = true;
 
     displayManager.defaultSession = lib.mkForce "umbriel";
+
+    logind.settings.Login = {
+      HandleLidSwitch = "ignore";
+      HandleLidSwitchExternalPower = "ignore";
+      HandleLidSwitchDocked = "ignore";
+    };
 
     # Enable CUPS to print documents.
     printing.enable = true;

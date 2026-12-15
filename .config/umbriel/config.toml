@@ -63,9 +63,9 @@ honor_restored_maximize = false
 # `umbriel outputs`.
 # https://docs.noctalia.dev/umbriel/configuration/#events
 #
-# [events]
-# lid_close = "umbriel msg output-disable eDP-1"
-# lid_open = "umbriel msg output-enable eDP-1"
+[events]
+lid_close = "/home/syevt/.config/umbriel/scripts/umbriel-lid-close.sh"
+lid_open = "umbriel msg output-enable eDP-1"
 
 # ==============================================================================
 # Screencast
@@ -86,11 +86,14 @@ honor_restored_maximize = false
 scale = 1.5
 # [output.DP-1]
 # mode = "2560x1440@144"
-# position = [0, 0]
+position = [0, 0]
 # scale = 1.25
 # vrr = "fullscreen"
 hdr = "auto"
 # sdr_transfer = "gamma22" # Or "srgb" for piecewise SDR decoding in HDR.
+
+[output.DP-1]
+position = [-2560, 0]
 
 # ==============================================================================
 # Appearance
@@ -178,8 +181,9 @@ natural_scroll = true
 # Layer rules
 # https://docs.noctalia.dev/umbriel/layer-rules/
 [[layer_rule]]
-match.namespace = "^noctalia-(bar-[^\"]+|notification|dock|panel|attached-panel|osd|desktop-widget-[^\"]*)$"
-blur = false
+# match.namespace = "^noctalia-(bar-[^\"]+|notification|dock|panel|attached-panel|osd|desktop-widget-[^\"]*)$"
+match.namespace = "^noctalia-(notification|dock|panel|attached-panel|osd|desktop-widget-[^\"]*)$"
+blur = true
 blur_ignore_alpha = 0.5
 blur_popups = true
 

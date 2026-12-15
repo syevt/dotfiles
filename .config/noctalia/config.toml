@@ -25,7 +25,7 @@ keyboard_layout = false
 
 [location]
 auto_locate = false
-address = "Kharkiv, UA"
+address = "Dnipro, UA"
 
 [shell.mpris]
 blacklist = [ "firefox", "chromium", "chrome" ]
