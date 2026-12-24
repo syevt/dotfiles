@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 
-for status in /sys/class/drm/card*-DP-1/status; do
+for status in /sys/class/drm/card*-DP-2/status; do
     [[ -r "$status" ]] || continue
 
     if [[ "$(<"$status")" == "connected" ]]; then

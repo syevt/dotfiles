@@ -297,7 +297,13 @@ in {
     # luciole.enable = true;
   };
 
-  nixpkgs.config.allowUnfree = true;
+  nixpkgs = {
+    config.allowUnfree = true;
+
+    overlays = [
+      (import ./unstable-packages.nix)
+    ];
+  };
 
   nix.settings.experimental-features = [
     "nix-command"
@@ -332,9 +338,7 @@ in {
     anki
     audacious
     bat
-    bemoji
     bibata-cursors
-    brightnessctl
     chromium
     crow-translate
     deadnix
@@ -342,9 +346,7 @@ in {
     dig
     elastic
     evtest
-    kdePackages.falkon
     fd
-    fuzzel
     fzf
     ghostty
     gimp
@@ -362,13 +364,13 @@ in {
     llvmPackages.clang
     lm_sensors
     lua54Packages.luacheck
+    luciole
     mpvpaper
     neovim
     niri
     noctalia
     noto-fonts-color-emoji
     oh-my-zsh
-    pcmanfm
     postman
     qbittorrent
     recoll
@@ -380,7 +382,6 @@ in {
     slurp
     smplayer
     statix
-    stow
     tesseract
     tmux
     tor
@@ -388,11 +389,12 @@ in {
     tree
     tree-sitter
     unzip
-    usb-modeswitch
+    upower
     usbutils
     viber
     vlc
     waybar
+    waytator
     wl-clipboard
     xclip
     xsensors

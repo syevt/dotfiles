@@ -30,6 +30,9 @@ address = "Dnipro, UA"
 [shell.mpris]
 blacklist = [ "firefox", "chromium", "chrome" ]
 
+[shell.panel]
+transparency_mode = "soft"
+
 [plugin_settings."thepunkoff/pomodoro"]
 enable-work-timer-sound = true
 use-bundled-alarm-sound = true

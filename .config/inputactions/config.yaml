@@ -103,7 +103,7 @@ mouse:
       strokes: [ *letter_e ]
       mouse_buttons: [ right ]
       actions:
-        - command: pcmanfm
+        - command: luciole
 
     - type: stroke
       strokes: [ *letter_f ]

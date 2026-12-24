@@ -105,15 +105,16 @@ prefer_no_csd = true
 border_width = 2
 corner_radius = 10
 
-# [appearance.blur]
-# enabled = true
-# optimized = true
-# passes = 2
-# radius = 3
-# noise = 0.02
-# brightness = 0.9
-# contrast = 0.9
-# saturation = 1.1
+[appearance.blur]
+# enabled = false
+client_requests = false
+optimized = true
+passes = 2
+radius = 3
+noise = 0.02
+brightness = 0.9
+contrast = 0.9
+saturation = 1.1
 
 # Choose the background color shown if the lock screen takes too long to appear.
 # [colors]
@@ -180,18 +181,31 @@ natural_scroll = true
 # ==============================================================================
 # Layer rules
 # https://docs.noctalia.dev/umbriel/layer-rules/
+# [[layer_rule]]
+# # match.namespace = "^noctalia-(bar-[^\"]+|notification|dock|panel|attached-panel|osd|desktop-widget-[^\"]*)$"
+# match.namespace = "^noctalia-(notification|dock|panel|attached-panel|osd|desktop-widget-[^\"]*)$"
+# blur = true
+# blur_ignore_alpha = 0.5
+# blur_popups = true
+# blur_optimized = false
+
+# # Explicitly disable blur on the top bar.
+# [[layer_rule]]
+# match.namespace = "noctalia-bar-default"
+# blur = false
+
+# Blur everything except the top bar.
 [[layer_rule]]
-# match.namespace = "^noctalia-(bar-[^\"]+|notification|dock|panel|attached-panel|osd|desktop-widget-[^\"]*)$"
+match.namespace = "^noctalia-bar-[^\"]+$"
+blur = false
+blur_popups = false
+
+# Keep blur on the other Noctalia surfaces.
+[[layer_rule]]
 match.namespace = "^noctalia-(notification|dock|panel|attached-panel|osd|desktop-widget-[^\"]*)$"
 blur = true
 blur_ignore_alpha = 0.5
 blur_popups = true
-
-# Panels, the dock, notifications and OSDs open over windows, so they blur the
-# live content behind them. The bar and desktop widgets sit on the wallpaper and
-# keep the cached wallpaper blur.
-[[layer_rule]]
-match.namespace = "^noctalia-(notification|dock|panel|attached-panel|osd)$"
 blur_optimized = false
 
 # ==============================================================================

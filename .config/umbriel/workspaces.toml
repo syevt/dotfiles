@@ -1,19 +1,24 @@
 [[workspace]]
 name = "1"
 layout.mode = "scrolling"
+home_output = "DP-2"
 
 [[workspace]]
 name = "2"
 layout.mode = "scrolling"
+home_output = "DP-2"
 
 [[workspace]]
 name = "3"
 layout.mode = "scrolling"
+home_output = "DP-2"
 
 [[workspace]]
 name = "4"
 layout.mode = "scrolling"
+home_output = "DP-2"
 
 [[workspace]]
 name = "5"
 layout.mode = "stacking"
+home_output = "DP-2"

@@ -49,12 +49,11 @@ return {
       builtin.find_files,
       { desc = "Telescope find files" }
     )
-    vim.keymap.set(
-      "n",
-      "<leader>rg",
-      builtin.live_grep,
-      { desc = "Telescope live grep" }
-    )
+    vim.keymap.set("n", "<leader>rg", function()
+      builtin.live_grep({
+        additional_args = { "--hidden" },
+      })
+    end, { desc = "Telescope live grep" })
     vim.keymap.set("n", ";", builtin.buffers, { desc = "Telescope buffers" })
     vim.keymap.set(
       "n",
