@@ -1,54 +1,273 @@
-[shell]
-font_family = "PT Sans Narrow"
-
-[theme]
-mode = "dark"
+[accessibility]
+ui_scale = 1.2500000111758709
 
 [bar.default]
+background_opacity = 0.74999998323619366
+capsule_thickness = 0.74999998696148396
+center = [ "workspaces" ]
+end = [
+    "media",
+    "cat",
+    "bar",
+    "widget",
+    "weather",
+    "keyboard_layout",
+    "temp",
+    "network",
+    "bluetooth",
+    "volume",
+    "brightness",
+    "battery",
+    "clock",
+    "tray",
+    "notifications",
+    "session"
+]
+hover_highlight = false
+margin_ends = 10
 position = "top"
+scale = 1.350000012665987
+shadow = false
+start = [ "launcher", "wallpaper", "active_window", "bar_2" ]
+thickness = 35
 
-[shell.keyboard_layout.custom_labels]
-"English (Dvorak)" = "🏴󠁧󠁢󠁥󠁮󠁧󠁿"
-"Ukrainian" = "🇺🇦"
+[battery]
+warning_threshold = 15
 
-[widget.keyboard_layout]
-show_glyph = false
-show_label = true
-display = "full"
-hide_when_single_layout = false
+[desktop_widgets]
+schema_version = 2
+widget_order = []
 
-[widget.keyboard_layout.actions]
-left = "exec ~/.dotfiles/.config/umbriel/scripts/set_keyboard_layout.sh toggle"
+    [desktop_widgets.grid]
+    cell_size = 16
+    major_interval = 4
+    visible = true
+
+    [desktop_widgets.widget]
+
+[dock]
+auto_hide = true
+background_opacity = 0.74999998323619366
+enabled = true
+launcher_position = "start"
+layer = "overlay"
+reserve_space = false
+
+[location]
+address = "Dnipro, UA"
+auto_locate = false
+
+[lockscreen_widgets]
+enabled = false
+schema_version = 2
+widget_order = [ "lockscreen-login-box@eDP-1", "lockscreen-login-box@DP-1", "lockscreen-login-box@DP-2" ]
+
+    [lockscreen_widgets.grid]
+    cell_size = 16
+    major_interval = 4
+    visible = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@DP-1"]
+    box_height = 196.0
+    box_width = 810.0
+    cx = 1280.0
+    cy = 1258.0
+    output = "DP-1"
+    placement_height = 1440.0
+    placement_width = 2560.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@DP-1".settings]
+        background_color = "surface_container"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_media_controls = true
+        show_password_reveal = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@DP-2"]
+    box_height = 196.0
+    box_width = 810.0
+    cx = 1280.0
+    cy = 1258.0
+    output = "DP-2"
+    placement_height = 1440.0
+    placement_width = 2560.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@DP-2".settings]
+        background_color = "surface_container"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_media_controls = true
+        show_password_reveal = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@eDP-1"]
+    box_height = 196.0
+    box_width = 810.0
+    cx = 960.0
+    cy = 898.0
+    output = "eDP-1"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@eDP-1".settings]
+        background_color = "surface_container"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_media_controls = true
+        show_password_reveal = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
 
 [osd.kinds]
 keyboard_layout = false
 
-[location]
-auto_locate = false
-address = "Dnipro, UA"
-
-[shell.mpris]
-blacklist = [ "firefox", "chromium", "chrome" ]
-
-[shell.panel]
-transparency_mode = "soft"
-
 [plugin_settings."thepunkoff/pomodoro"]
-enable-work-timer-sound = true
-use-bundled-alarm-sound = true
 bypass-noctalia-sound-globals = true
-work-duration = 45
-short-break-duration = 10
+enable-work-timer-sound = true
 long-break-duration = 30
+short-break-duration = 10
+use-bundled-alarm-sound = true
+work-duration = 45
 
-[widget.widget]
-type = "thepunkoff/pomodoro:widget"
-widget-glyph-main = "time-duration-45"
-# widget-glyph-main = "pomodoro"
-widget-glyph-work = "clock-play"
-widget-glyph-break = "coffee"
+[plugins]
+enabled = [
+    "noctalia/umbriel-companion",
+    "ahmedhossamdev/sticky-notes",
+    "remo/noctes",
+    "noctalia/bongocat",
+    "thepunkoff/pomodoro",
+    "noctalia/lyrics"
+]
+
+[shell]
+font_family = "PT Sans Narrow"
+polkit_agent = true
+umbriel_audio_provider_enabled = true
+
+    [shell.greeter_sync]
+    auto_sync = true
+
+    [shell.keyboard_layout.custom_labels]
+    "English (Dvorak)" = "🏴󠁧󠁢󠁥󠁮󠁧󠁿"
+    Ukrainian = "🇺🇦"
+
+    [shell.launcher]
+    categories = false
+    layout = "simple"
+    show_app_origin_indicator = false
+
+    [shell.mpris]
+    blacklist = [ "firefox", "chromium", "chrome" ]
+
+    [shell.panel]
+    transparency_mode = "soft"
+
+[theme]
+builtin = "Ayu"
+community_palette = "Catppuccin Mocha Pink"
+mode = "dark"
+source = "wallpaper"
+wallpaper_scheme = "m3-content"
+
+    [theme.templates]
+    builtin_ids = [ "luciole", "umbriel" ]
+    community_ids = [ "pywalfox", "neovim", "tmux" ]
+
+[wallpaper.default]
+path = "/home/syevt/Pictures/alena-aenami-rooflinesgirl-1k-2.jpg"
+
+[wallpaper.last]
+path = "/home/syevt/Pictures/alena-aenami-rooflinesgirl-1k-2.jpg"
+
+[wallpaper.monitors.DP-2]
+path = "/home/syevt/Pictures/alena-aenami-rooflinesgirl-1k-2.jpg"
+
+[wallpaper.monitors.eDP-1]
+path = "/home/syevt/Pictures/alena-aenami-rooflinesgirl-1k-2.jpg"
+
+[[wallpaper.favorite]]
+path = "/home/syevt/Pictures/swans3.jpg"
+
+[widget.bar]
+type = "ahmedhossamdev/sticky-notes:bar"
+
+[widget.bar_2]
+type = "noctalia/lyrics:bar"
+
+[widget.battery]
+show_label = false
+
+[widget.brightness]
+show_label = false
 
 [widget.cat]
 input_devices = [ "/dev/input/by-path/platform-i8042-serio-0-event-kbd" ]
 type = "noctalia/bongocat:cat"
-# scale = 1.4
+
+[widget.clock]
+format = "{:%H:%M, %a %d %b}"
+
+[widget.keyboard_layout]
+display = "full"
+hide_when_single_layout = false
+show_glyph = false
+show_label = true
+
+    [widget.keyboard_layout.actions]
+    left = "exec exec ~/.dotfiles/.config/umbriel/scripts/set_keyboard_layout.sh toggle"
+
+[widget.media]
+enabled = false
+hide_when_no_media = true
+
+[widget.network]
+show_label = false
+
+[widget.volume]
+show_label = false
+
+[widget.weather]
+scale = 1.4000000000000001
+show_condition = false
+
+[widget.widget]
+type = "thepunkoff/pomodoro:widget"
+widget-glyph-break = "coffee"
+widget-glyph-main = "time-duration-45"
+widget-glyph-work = "clock-play"
