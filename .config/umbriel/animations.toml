@@ -8,20 +8,16 @@ files = [
 #   "~/data/projects/community-umbriel-shaders/animation/ghostly-tear-wave/effect.toml",
 #   "~/data/projects/community-umbriel-shaders/animation/hologram-boot/effect.toml",
   "~/data/projects/community-umbriel-shaders/animation/shattered-glass/effect.toml",
-#   "~/data/projects/community-umbriel-shaders/border/beach-surf/effect.toml",
-#   "~/data/projects/community-umbriel-shaders/border/dual-orbit/effect.toml",
-#   "~/data/projects/community-umbriel-shaders/border/faerie-magic/effect.toml",
-#   "~/data/projects/community-umbriel-shaders/border/flowing-water/effect.toml",
-#   "~/data/projects/community-umbriel-shaders/border/fuse/effect.toml",
-#   "~/data/projects/community-umbriel-shaders/border/ghostly-tear-border/effect.toml",
-#   "~/data/projects/community-umbriel-shaders/border/heartbeat/effect.toml",
-#   "~/data/projects/community-umbriel-shaders/border/lightning/effect.toml",
-#   "~/data/projects/community-umbriel-shaders/border/neon-bleed/effect.toml",
-#   "~/data/projects/community-umbriel-shaders/border/portal-lava/effect.toml",
-#   "~/data/projects/community-umbriel-shaders/border/rainbow/effect.toml",
-#   "~/data/projects/community-umbriel-shaders/border/sentient-runner/effect.toml",
-#   "~/data/projects/community-umbriel-shaders/border/sentient-spark/effect.toml",
-#   "~/data/projects/community-umbriel-shaders/border/spectrum/effect.toml",
+  "~/data/projects/community-umbriel-shaders/border/beach-surf/effect.toml",
+  "~/data/projects/community-umbriel-shaders/border/flowing-water/effect.toml",
+  "~/data/projects/community-umbriel-shaders/border/ghostly-tear-border/effect.toml",
+  "~/data/projects/community-umbriel-shaders/border/neon-bleed/effect.toml",
+  "~/data/projects/community-umbriel-shaders/border/oscilloscope/effect.toml",
+  "~/data/projects/community-umbriel-shaders/border/pink-ribbon/effect.toml",
+  "~/data/projects/community-umbriel-shaders/border/portal-lava/effect.toml",
+  "~/data/projects/community-umbriel-shaders/border/pulse/effect.toml",
+  "~/data/projects/community-umbriel-shaders/border/singularity-ring/effect.toml",
+  "~/data/projects/community-umbriel-shaders/border/spectrum/effect.toml",
 #   "~/data/projects/community-umbriel-shaders/cursor/frayed-veil/effect.toml",
 #   "~/data/projects/community-umbriel-shaders/cursor/pond-wake/effect.toml",
 #   "~/data/projects/community-umbriel-shaders/cursor/spectral-wake/effect.toml",
@@ -87,25 +83,21 @@ curve = "linear"
 # curve = "spring:1,800"
 
 [effects]
-# max_fps = 30
+max_fps = 10
 # border = "beach-surf"
-# border = "dual-orbit"
-# border = "faerie-magic"
 # border = "flowing-water"
-# border = "fuse"
 # border = "ghostly-tear-border"
-# border = "heartbeat"
-# border = "lightning"
 # border = "neon-bleed"
+# border = "oscilloscope"
+# border = "pink-ribbon"
 # border = "portal-lava"
-# border = "rainbow"
-# border = "sentient-runner"
-# border = "sentient-spark"
+# border = "pulse"
+border = "singularity-ring"
 # border = "spectrum"
-# window = "window.fire-tendrils"
 # cursor = "frayed-veil"
 # cursor = "cursor.pond-wake"
 # cursor = "spectral-wake"
+# window = "window.fire-tendrils"
 
 [animation.windows_drag]
 physics = true
