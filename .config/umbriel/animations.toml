@@ -1,11 +1,9 @@
 [include]
 files = [
-#   "/run/current-system/sw/share/umbriel/effects/border/pulse/effect.toml",
 #   "/run/current-system/sw/share/umbriel/effects/animation/reveal/effect.toml",
 #   "/run/current-system/sw/share/umbriel/effects/animation/squash/effect.toml",
 #   "~/data/projects/community-umbriel-shaders/window/fire-tendrils/effect.toml",
 #   "~/data/projects/community-umbriel-shaders/animation/flame-grilled/effect.toml",
-#   "~/data/projects/community-umbriel-shaders/animation/ghostly-tear-wave/effect.toml",
 #   "~/data/projects/community-umbriel-shaders/animation/hologram-boot/effect.toml",
   "~/data/projects/community-umbriel-shaders/animation/shattered-glass/effect.toml",
   "~/data/projects/community-umbriel-shaders/border/beach-surf/effect.toml",
